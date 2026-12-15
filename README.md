@@ -43,3 +43,6 @@ No fee-on-transfer or rebasing tokens, no oracle, no flash swaps, no sandwich pr
 ## Run
 Node.js 22: npm install, npm test, npm run coverage.
 Tests cover liquidity, both swap directions, slippage, donations, inverse quotes and randomized invariants. Actual execution and coverage are not yet verified. No Sepolia deployment is claimed.
+
+## Additional verification
+Run `node examples/reference-calculations.cjs` to check the standalone mathematical reference model. This does not execute the Solidity contract or replace the contract test suite. See [manual verification checklist](docs/manual-verification.md) for demonstration scenarios.
